@@ -8,6 +8,6 @@ All members should read the rules
 
 https://github.com/deadlyvipers
 
-##Here is more, from doing the Wiki's section of the course
+Here is more, from doing the Wiki's section of the course
 
 Status: [![Build Status](https://secure.travis-ci.org/rails/arel.svg?branch=master)](http://travis-ci.org/rails/arel)
